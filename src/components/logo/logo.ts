@@ -1,5 +1,5 @@
 import logoSheet from './logo.css' with { type: 'css'};
-import logoSvg from './logo.svg?type=raw';
+import logoSvg from './logo.svg?type=text';
 
 const template = document.createElement("template");
 
