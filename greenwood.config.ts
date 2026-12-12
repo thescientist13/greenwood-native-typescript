@@ -16,6 +16,7 @@ const config: Config = {
   },
   port,
   prerender: true,
+  staticExport: true,
   plugins: [
     greenwoodPluginAdapterVercel(options),
     greenwoodPluginCssModules(),
