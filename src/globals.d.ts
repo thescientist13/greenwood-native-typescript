@@ -1,5 +1,5 @@
 // Greenwood Raw plugin
-declare module "*?type=raw" {
+declare module "*?type=text" {
   const content: string;
   export default content;
 }
